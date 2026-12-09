@@ -13,7 +13,7 @@ mojafirma/
 │   └── header.html        # Część szablonu: nagłówek z tytułem i nawigacją
 ├── patterns/
 │   └── hero-cta.php       # Własny wzorzec blokowy: sekcja powitalna Hero z przyciskiem CTA
-├── screenshots/           # Zrzuty ekranu działającego motywu
+├── screenshot/            # Zrzuty ekranu działającego motywu
 ├── templates/
 │   ├── 404.html           # Szablon błędu 404 z wyszukiwarką
 │   ├── archive.html       # Szablon archiwum wpisów i kategorii
