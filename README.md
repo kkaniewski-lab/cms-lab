@@ -1,4 +1,4 @@
-# Motyw blokowy WordPress – Moja Firma (`mojafirma`)
+# Motyw blokowy WordPress – Moja Firma
 
 Własny motyw blokowy (Full Site Editing) stworzony w ramach Mini Projektu MP2 (ścieżka L4) dla fikcyjnej pracowni architektury wnętrz **Przestrzeń Forma – Studio Architektury Wnętrz**.
 
