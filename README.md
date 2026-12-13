@@ -26,4 +26,4 @@ mojafirma/
 └── theme.json             # Globalne ustawienia układu, palety kolorów i stylów bloków
 
 UŻYCIE AI
-Zakres użycia: Weryfikacja składni pliku theme.json, wygenerowanie bazowej struktury szablonów HTML (templates/, parts/), przygotowanie nagłówka rejestracji wzorca patterns/hero-cta.php na bazie własnego układu Hero z MP1
+Zakres użycia: Weryfikacja składni pliku theme.json, wygenerowanie bazowej struktury szablonów HTML
